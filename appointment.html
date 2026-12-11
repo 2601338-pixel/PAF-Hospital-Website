@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | PAF Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+        <div class="container">
+            Quality Healthcare | Patient Care & Wellbeing
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container nav-wrap">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">PAF</span>
+                <span class="brand-name">PAF Hospital</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="appointment.html" class="active">Appointment</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="appointment.html" class="btn nav-cta">
+                Book Appointment
+            </a>
+
+            <button class="menu-toggle"
+                onclick="document.querySelector('.nav-links').classList.toggle('open')">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+
+            <span class="eyebrow">ONLINE APPOINTMENT</span>
+
+            <h1>Book Your Appointment</h1>
+
+            <p>
+                Take the first step towards better healthcare.
+                Complete the form below to submit a sample appointment request.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section class="section">
+        <div class="container grid-2">
+
+            <!-- Form -->
+            <div class="form-shell">
+
+                <span class="eyebrow">APPOINTMENT FORM</span>
+
+                <h2>Request an Appointment</h2>
+
+                <p>
+                    Please provide the required information.
+                </p>
+
+                <form action="#" method="post">
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label for="fullname">Full Name</label>
+                            <input
+                                type="text"
+                                id="fullname"
+                                name="fullname"
+                                placeholder="Enter your full name"
+                                required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Phone Number</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter phone number"
+                                required>
+                        </div>
+
+                        <div class="field">
+                            <label for="date">Preferred Date</label>
+                            <input
+                                type="date"
+                                id="date"
+                                name="date"
+                                required>
+                        </div>
+
+                        <div class="field">
+                            <label for="department">Select Department</label>
+
+                            <select id="department" name="department" required>
+                                <option value="">Choose Department</option>
+                                <option>General Medicine</option>
+                                <option>Cardiology</option>
+                                <option>Paediatrics</option>
+                                <option>Surgery</option>
+                                <option>Diagnostics</option>
+                                <option>Emergency Care</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="time">Preferred Time</label>
+
+                            <select id="time" name="time" required>
+                                <option value="">Choose Time</option>
+                                <option>Morning</option>
+                                <option>Afternoon</option>
+                                <option>Evening</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Additional Message</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Write your message here..."></textarea>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn">
+                        Submit Appointment Request
+                    </button>
+
+                    <p class="form-note">
+                        Academic demonstration only. This form does not
+                        send or store real appointment requests.
+                    </p>
+
+                </form>
+
+            </div>
+
+            <!-- Information Panel -->
+            <div class="info-panel">
+
+                <span class="eyebrow">PATIENT INFORMATION</span>
+
+                <h2>Your Health Comes First</h2>
+
+                <p>
+                    We believe that every patient deserves attention,
+                    respect and clear medical guidance.
+                </p>
+
+                <div class="info-item">
+                    <h3>01. Choose a Department</h3>
+                    <p>
+                        Select the medical department related to
+                        your healthcare needs.
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>02. Provide Your Details</h3>
+                    <p>
+                        Enter your basic information carefully
+                        in the appointment form.
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>03. Appointment Review</h3>
+                    <p>
+                        In a real hospital system, staff would review
+                        the request and confirm availability.
+                    </p>
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900"
+                    alt="Healthcare professional"
+                    class="split-img">
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+                    <h3>PAF Hospital</h3>
+
+                    <p>
+                        A student-designed healthcare website concept
+                        focused on professional presentation and
+                        accessible information.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+
+                    <a href="index.html">Home</a>
+                    <a href="departments.html">Departments</a>
+                    <a href="doctors.html">Doctors</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+
+                    <a href="appointment.html">Appointment</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 PAF Hospital Website Concept. Academic Project.
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
